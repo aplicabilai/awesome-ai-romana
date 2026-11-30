@@ -57,8 +57,10 @@ Pe meserii, cu buton de copiere: [agricultori](https://aplicabilai.ro/prompturi/
 - [Gemini în română: e gratuit? Cum îl folosești](https://aplicabilai.ro/ghid/gemini-in-romana/) – Aplicația Gemini are variantă gratuită și merge în română. Ce primești fără abonament, cine îți poate citi conversațiile și primele prompturi pentru muncă.
 - [Gemini pentru studenți: 12 luni gratuit, pas cu pas](https://aplicabilai.ro/ghid/gemini-gratuit-pentru-studenti/) – Oferta Google pentru studenții din România: cine are dreptul, ce acte cere verificarea, pașii de activare, ce faci după 12 luni și cum înveți cu Gemini.
 - [Grok în română: ce este și cum îl folosești](https://aplicabilai.ro/ghid/grok-in-romana/) – Grok, asistentul AI de la xAI, merge și în română. Unde îl găsești, ce setări de confidențialitate oprești, ce nu scrii niciodată și primele prompturi.
+- [Meta AI în WhatsApp: ce vede și cum îl folosești](https://aplicabilai.ro/ghid/meta-ai-whatsapp/) – Ce este cercul albastru din WhatsApp, ce poate citi Meta AI și ce nu, cum îl folosești la muncă, ce nu-i scrii niciodată și ce setări ai pentru grupuri.
 - [Model scrisoare de intenție și cum o scrii cu AI](https://aplicabilai.ro/ghid/model-scrisoare-de-intentie/) – Model de scrisoare de intenție în română, pe paragrafe, două exemple complete fără experiență, variante și cum te ajută AI-ul fără să sune generic.
 - [Nano Banana în română: poze cu Gemini, pas cu pas](https://aplicabilai.ro/ghid/nano-banana-in-romana/) – Ce este Nano Banana, unde îl găsești oficial, cum faci și editezi o poză în Gemini, cum recunoști site-urile care doar îi împrumută numele și ce nu încarci.
+- [NotebookLM în română: rezumate și teste din cursuri](https://aplicabilai.ro/ghid/notebooklm-in-romana/) – Ce este NotebookLM, numit acum Gemini Notebook, cum îl folosești gratuit în română și cum faci din cursul tău rezumat, test și ghid de studiu.
 <!-- auto:ghiduri:end -->
 
 ## Unelte gratuite
