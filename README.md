@@ -106,6 +106,7 @@ Escrocii folosesc deja voci clonate și video-uri generate („deepfake”). Res
 
 - [OpenLLM-Ro](https://github.com/OpenLLM-Ro) – comunitatea care construiește modele de limbaj deschise pentru română (RoLlama, RoMistral, RoGemma), cu codul de antrenare și evaluare. Modelele: [Hugging Face](https://huggingface.co/OpenLLM-Ro).
 - [Piper – voci în română](https://huggingface.co/rhasspy/piper-voices/tree/main/ro/ro_RO) – sinteză vocală (text-to-speech) offline, open source, cu voce în română.
+- [CarteaMare API și MCP](https://carteamare.ro/api) – API REST gratuit (10.000 de apeluri pe lună) și server MCP cu date despre peste 2 milioane de firme din România: registrul comerțului, bilanțuri, ANAF, contracte publice, fonduri UE.
 
 ## Contribuie
 
